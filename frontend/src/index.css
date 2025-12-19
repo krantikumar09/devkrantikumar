@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "@/assets/fonts/mluvka/fonts.css";
+@import "tailwindcss";
+/* @import "tw-animate-css"; */
+
+@custom-variant dark (&:is(.dark *));
+
+
+@theme {
+  /* FONT */
+  --font-mluvka: "Mluvka", "sans-serif";
+  --font-inter: "Inter", sans-serif;
+
+  /* COLORS */
+  --color-primary-500: #FF5E00;
+  --color-primary-400: #FF8640;
+
+  /* --color-grayscale-900: #0D0D0D;
+  --color-grayscale-800: #1F1F1F;
+  --color-grayscale-700: #303030;
+  --color-grayscale-600: #545454;
+  --color-grayscale-500: #757575;
+  --color-grayscale-200: #DEDEDE;
+  --color-grayscale-100: #F2F2F2;
+  --color-grayscale-0: #FFFFFF; */
+
+  --color-success: #76C238;
+  --color-error: #E03131;
+
+  /* TYPOGRAPHY */
+  
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+
+@layer base {
+  * {
+    @apply font-mluvka;
+  }
+  body {
+    @apply bg-white;
+  }
+}
+
+  .container {
+    @apply container mx-auto px-5;
+  }
+
+  .section-padding {
+    @apply py-[100px];
+  }
+
+  /* Custom Heading Definitions using clamp() for extreme fluid scaling */
+
+.h1-clamp {
+  @apply font-mluvka font-extrabold leading-[1em] -tracking-[0.02em];
+  font-size: clamp(3.75rem, 8vw + 3rem, 7.5rem); /* 60px to 120px */
+}
+
+.h2-clamp {
+  @apply font-mluvka font-extrabold leading-[1em] -tracking-[0.02em];
+  font-size: clamp(3.1875rem, 5vw + 2rem, 5rem); /* 51px to 80px */
+}
+
+.h3-clamp {
+  @apply font-mluvka font-extrabold leading-[1.2em] -tracking-[0.02em];
+  font-size: clamp(2.5rem, 3.5vw + 1.5rem, 3.75rem); /* 40px to 60px */
+}
+
+.h4-clamp {
+  @apply font-mluvka font-extrabold leading-[1.1em] -tracking-[0.02em];
+  font-size: clamp(2rem, 3vw + 1rem, 3.125rem); /* 32px to 50px */
+}
+
+.h5-clamp {
+  @apply font-mluvka font-extrabold leading-[1.1em];
+  font-size: clamp(1.5rem, 3vw + 0.5rem, 2.5rem); /* 24px to 40px */
+}
+
+.h6-clamp {
+  @apply font-mluvka font-extrabold leading-[1.2em];
+  font-size: clamp(1.1875rem, 2vw + 0.5rem, 1.875rem); /* 19px to 30px */
+}
+
+  /* Custom Typography Definitions using clamp() for responsiveness and accessibility */
+
+.body-12-bold {
+  @apply font-mluvka font-bold leading-[1.4em];
+  font-size: clamp(0.5rem, 1.2vw + 0.5rem, 0.75rem);
+}
+
+.body-14 {
+  @apply font-mluvka font-normal leading-[1.6em];
+  font-size: clamp(0.5625rem, 1.3vw + 0.5rem, 0.875rem);
+}
+
+.body-14-bold {
+  @apply font-mluvka font-bold leading-[1.4em];
+  font-size: clamp(0.5625rem, 1.3vw + 0.5rem, 0.875rem);
+}
+
+.body-16 {
+  @apply font-mluvka font-normal leading-[1.8em];
+  font-size: clamp(0.9375rem, 0.2vw + 0.9rem, 1rem);
+}
+
+.body-16-bold {
+  @apply font-mluvka font-bold leading-[1.4em];
+  font-size: clamp(0.625rem, 1.5vw + 0.4rem, 1rem);
+}
+
+.body-20-bold {
+  @apply font-mluvka font-bold leading-[1.2em] -tracking-[0.02em];
+  font-size: clamp(0.8125rem, 1.8vw + 0.4rem, 1.25rem);
+}
+
+.body-24 {
+  @apply font-inter font-normal leading-[1.6em] -tracking-[0.02em];
+  font-size: clamp(0.9375rem, 2.5vw + 0.3rem, 1.5rem);
+}
+
+.body-24-bold {
+  @apply font-mluvka font-bold leading-[1.2em] -tracking-[0.02em];
+  font-size: clamp(0.9375rem, 2.5vw + 0.3rem, 1.5rem);
+}
+
+.body-30-bold {
+  @apply font-mluvka font-bold leading-[1.4em];
+  font-size: clamp(1rem, 3vw + 0.5rem, 1.875rem);
+}
+
+  .link {
+    @apply text-white hover:text-primary-500;
+  }
+
+  .link-2 {
+    @apply text-neutral-900 hover:text-primary-500;
+  }
+
+  .link-3 {
+    @apply text-primary-500 hover:text-primary-400;
+  }
+
+  .glass-effect-custom {
+    @apply backdrop-blur-[20px]  rounded-2xl; /* Use the existing Tailwind utility */
+    
+    /* Apply the complex radial gradient directly */
+    background: radial-gradient(50% 50% at 92.30000000000001% 5.2%, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.1) 100%);
+    
+    /* Add vendor prefixes if needed, though Tailwind often handles them for filters */
+    -webkit-backdrop-filter: blur(20px); 
+  }
+
+  .glass-bar-custom {
+    @apply w-full h-[5px] overflow-hidden;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+  }
