@@ -1,5 +1,5 @@
 import React from "react";
-import { Heading } from "@/components/typography/heading";
+import { Heading } from "@/components/typography/Heading";
 import { PrimaryButton } from "@/components/PrimaryButton";
 import ProjectCard from "@/components/ProjectCard";
 import { useAllProjects } from "@/hooks/useProjects";

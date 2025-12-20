@@ -1,8 +1,8 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Heading } from "@/components/typography/heading";
+import { Heading } from "@/components/typography/Heading";
 import { PrimaryButton } from "@/components/PrimaryButton";
-import { images } from "../../assets/images/images";
+import { images } from "@/assets/images/images";
 import {  slideIn, staggerContainer } from "@/lib/animations";
 
 const About = () => {

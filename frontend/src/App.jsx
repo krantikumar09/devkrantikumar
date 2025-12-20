@@ -7,8 +7,7 @@ import PageNotFound from "@/pages/PageNotFound";
 import AboutPage from "@/pages/AboutPage";
 import ProjectPage from "@/pages/ProjectPage";
 import ContactPage from "@/pages/ContactPage";
-import AppLayout from "./layout/AppLayout";
-import ProjectDetailsPage from "./pages/ProjectDetailsPage";
+import AppLayout from "@/layout/AppLayout";
 
 function App() {
   return (
@@ -18,7 +17,6 @@ function App() {
         <Route path="/about" element={<AboutPage />} />
         <Route path="/projects" element={<ProjectPage />} />
         <Route path="/contact" element={<ContactPage />} />
-        <Route path="/projects/:id" element={<ProjectDetailsPage/>}/>
 
         <Route path="*" element={<PageNotFound />} />
       </Route>

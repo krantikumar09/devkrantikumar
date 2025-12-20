@@ -1,5 +1,5 @@
 import React from "react";
-import { Heading } from "@/components/typography/heading";
+import { Heading } from "@/components/typography/Heading";
 import { Badge } from "@/components/ui/badge";
 import { motion } from "framer-motion";
 import {

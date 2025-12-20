@@ -1,5 +1,5 @@
 import { useLocation } from "react-router-dom";
-import { Heading } from "@/components/typography/heading";
+import { Heading } from "@/components/typography/Heading";
 import Header from "@/components/section/Header";
 import Features from "@/components/Features";
 import { useRef } from "react";

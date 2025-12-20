@@ -3,7 +3,7 @@ import { useState } from "react";
 import Logo from "@/components/Logo";
 import Nav from "@/components/Nav";
 import { useApp } from "@/context/AppContext";
-import { revealHeader } from "../../lib/animations";
+import { revealHeader } from "@/lib/animations";
 
 const Header = () => {
   const { isMenuOpen } = useApp();
