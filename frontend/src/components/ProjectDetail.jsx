@@ -2,7 +2,7 @@ import React from "react";
 import { useParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { getProjectDetails } from "../services/projectServices";
-import { Heading } from "@/components/typography/heading";
+import { Heading } from "@/components/typography/Heading";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Link, Github } from "lucide-react";

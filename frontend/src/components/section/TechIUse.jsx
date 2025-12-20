@@ -6,7 +6,7 @@ import {
   CarouselContent,
   CarouselItem,
 } from "@/components/ui/carousel";
-import { Heading } from "@/components/typography/heading";
+import { Heading } from "@/components/typography/Heading";
 import TechCard from "@/components/TechCard";
 import { assetsIcon } from "@/assets/images/icons/assetsIcons";
 import { motion } from "framer-motion";

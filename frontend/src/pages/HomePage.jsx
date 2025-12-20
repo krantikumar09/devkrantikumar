@@ -4,7 +4,6 @@ import About from "@/components/section/About";
 import TechIUse from "@/components/section/TechIUse";
 import FeaturedProjects from "@/components/section/FeaturedProjects";
 import ContactCTA from "@/components/section/ContactCTA";
-
 import { images } from "@/assets/images/images";
 
 const HomePage = () => {

@@ -1,5 +1,5 @@
 import React from "react";
-import { Heading } from "@/components/typography/heading";
+import { Heading } from "@/components/typography/Heading";
 import ContactForm from "@/components/ContactForm";
 import { Github, Instagram, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
