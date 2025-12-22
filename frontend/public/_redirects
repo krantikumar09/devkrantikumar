@@ -1,6 +1,1 @@
-# Specifically allow manifest and static files to bypass the redirect
-/site.webmanifest  /site.webmanifest  200
-/assets/* /assets/:splat     200
-
-# Your existing global redirect
-/* /index.html        200
+/* /index.html   200
